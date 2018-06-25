@@ -14,3 +14,22 @@ If you are not logged in, the dropdown has two options: Sign In (takes you to th
 * By clicking on the movie card you get to the movie page with the content about this particular movie.
 * The advertisement jumbotron can be closed by pressing 'Close' button 
 * By clicking on the article card you get to the external website where you can read the full article. 
+
+### **LOGIN**
+
+A simple page where user can Sign in using his credentials. Different types of errors pop up based on the user's input (wrong credentials, empty blanks, etc). It has a link to go to REGISTER page
+
+### **REGISTER**
+
+A simple page where user can Sign Up by providing a username and a password. Username should be unique. Different types of errors pop up based on the user's input (Username is not unique, empty blanks, etc. )
+
+### **PROFILE**
+When user signs in it gets to the Profile page. This a page that has all information about the user: His BIO, his Photo/Img, the list of people the user follows, the list of liked movies, the list of bookmarked movies. Depending on the user's role, user can see different buttons. ADMINISTRATOR has a button to go to the admin panel, and the user has a button to go to the USERS page where he can find a list of all other users. When user is in his profile he also can edit personal information and choose an img of default 8 imgs or set a custom profile img by providing url. User can also get a profile page of another user. In this case he cannot edit anything, only view the content. Also, user has an option to follow/unfollow another user by pressing corresponding button.
+
+### **ADMIN**
+
+The admin panel has 3 tabs: Users, Movies, Logs
+
+### ***USERS**
+
+Tt
