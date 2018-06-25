@@ -41,6 +41,12 @@ When user signs in it gets to the Profile page. This a page that has all informa
 
 The admin panel has 3 tabs: Users, Movies, Logs
 
-### ***USERS**
+### **USERS**
+This page contains a list of all users. Regular user has a card deck view by default, Admin user has a table list by default. However, the view can be changed by pressing a button on the top right corner. Regular user can view each user's information and navigate to different profiles from here (by pressing on the user's icon). Admin user can modify and delete other users, as well as create new ones. 
 
-Tt
+### **MOVIES**
+This page is accessible only by admin user. Admin can modify and delete each movie that is already in db. 
+
+### **LOGS**
+This page is accessible only by admin user. Admin can see all users' actions like/unlike/review/delete_review/bookmark/unbookmark/follow/unfollow
+
