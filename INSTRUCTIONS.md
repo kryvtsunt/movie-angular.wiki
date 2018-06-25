@@ -15,6 +15,17 @@ If you are not logged in, the dropdown has two options: Sign In (takes you to th
 * The advertisement jumbotron can be closed by pressing 'Close' button 
 * By clicking on the article card you get to the external website where you can read the full article. 
 
+### **SEARCH**
+
+This page is accessible for all users (even anonymous). Here you have two options:
+* Search movie by title (left side): deck of movie cards renders dynamically as you type.
+* Discover movies (right side): you have 3 dropdowns: year, genre, and sort; and a Search button. Customize your querry, and discover new movies. Here you have several pages of movies. You can use page buttons on the bottom, to travel between pages. 
+By clicking on a particular movie you are transfered to the MOVIE page.
+
+
+### **MOVIE**
+This page has all information about the movie. It is either taken from app's db (if it was edited by admin) or from external API. If user is not logged in he can only view the content. If the user is logged in he can write reviews, like, and bookmark a movie. 
+ 
 ### **LOGIN**
 
 A simple page where user can Sign in using his credentials. Different types of errors pop up based on the user's input (wrong credentials, empty blanks, etc). It has a link to go to REGISTER page
