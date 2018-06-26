@@ -7,5 +7,4 @@
 * This is a client side of the app. 
 * The middle tier is in the different repo: https://github.com/kryvtsunt/movie-nodejs
 
-* The app is also deployed to heroku. You can find it here:
-https://tk-movie-angular.herokuapp.com/
+* The app is also deployed to heroku. You can find it here: https://tk-movie-angular.herokuapp.com/
