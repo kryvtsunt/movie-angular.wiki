@@ -9,5 +9,5 @@ To start the application on your local machine you need to:
 * Start your favorite browser and proceed to localhost:4200/home
 
 The other option is to test app online:
-https://tk-movie-angular.herokuapp.com/
+https://tk-movie-angular.herokuapp.com/            
 (note that the version deployed to heroku can be not the latest one)
